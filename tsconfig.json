@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    // Версия JavaScript, в которую компилируется TypeScript
+    // ES2020 — современный стандарт без лишнего транспайлинга
+
+    "lib": ["DOM", "DOM.Iterable", "ES2020"],
+    // Набор стандартных библиотек:
+    // DOM — доступ к window, document и браузерным API
+    // DOM.Iterable — поддержка for...of, NodeList и т.д.
+    // ES2020 — современные возможности JS
+
+    "module": "ESNext",
+    // Тип модулей
+    // ESNext — Webpack сам обрабатывает ES-модули и tree-shaking
+
+    "moduleResolution": "Node",
+    // Алгоритм поиска модулей как в Node.js
+    // Позволяет корректно резолвить npm-пакеты
+
+    "jsx": "react-jsx",
+    // Новый JSX runtime (React 17+)
+    // Не требует import React from "react" в каждом файле
+
+    "strict": true,
+    // Включает строгую типизацию:
+    // strictNullChecks, noImplicitAny и другие проверки
+    // Помогает ловить ошибки на этапе разработки
+
+    "esModuleInterop": true,
+    // Позволяет использовать default-импорты из CommonJS модулей
+    // Например: import styled from "styled-components"
+
+    "skipLibCheck": true,
+    // Пропускает проверку типов в node_modules
+    // Ускоряет сборку, не влияет на безопасность проекта
+
+    "forceConsistentCasingInFileNames": true,
+    // Запрещает разные регистры в путях импортов
+    // Предотвращает баги между Windows / Linux
+
+    "baseUrl": "./src",
+    "types": ["node", "styled-components"]
+  },
+  "include": ["src"]
+}
